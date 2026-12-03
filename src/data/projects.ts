@@ -150,6 +150,14 @@ export const PROJECTS: Project[] = [
     thumbnail: "/img/vr-multimarcas-preview.jpg",
     tags: ["Landing Page", "Motos", "Motion design"],
   },
+  {
+    slug: "notefix",
+    title: "TechFix",
+    description: "Landing page para assistência técnica de notebook e informática, com notebook em 3D que abre a tampa, raio-x animado das peças, comparador antes/depois e simulador de orçamento direto para o WhatsApp.",
+    demoPath: "/demos/notefix/index.html",
+    thumbnail: "/img/notefix-preview.jpg",
+    tags: ["Landing Page", "Assistência técnica", "Motion design"],
+  },
 ]
 
 export function getProjectBySlug(slug: string): Project | undefined {
