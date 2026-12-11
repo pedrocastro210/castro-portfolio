@@ -158,6 +158,14 @@ export const PROJECTS: Project[] = [
     thumbnail: "/img/notefix-preview.jpg",
     tags: ["Landing Page", "Assistência técnica", "Motion design"],
   },
+  {
+    slug: "acai",
+    title: "Casa do Açaí",
+    description: "Landing page para açaiteria, com sabores trocando na rolagem em volta da tigela, vídeo do açaí sendo batido conforme a página desce e montador de copo ou tigela com preço na hora e pedido direto para o WhatsApp.",
+    demoPath: "/demos/acai/index.html",
+    thumbnail: "/img/acai-preview.jpg",
+    tags: ["Landing Page", "Alimentação", "Motion design"],
+  },
 ]
 
 export function getProjectBySlug(slug: string): Project | undefined {
