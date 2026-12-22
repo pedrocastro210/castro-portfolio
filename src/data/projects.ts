@@ -166,6 +166,14 @@ export const PROJECTS: Project[] = [
     thumbnail: "/img/acai-preview.jpg",
     tags: ["Landing Page", "Alimentação", "Motion design"],
   },
+  {
+    slug: "moda",
+    title: "Maré Boutique",
+    description: "Vitrine cinematográfica para loja de moda feminina, com passarela de looks na abertura, mar que muda do amanhecer à noite conforme a página desce, montador de look e sacola que vira pedido no WhatsApp.",
+    demoPath: "/demos/moda/index.html",
+    thumbnail: "/img/moda-preview.jpg",
+    tags: ["Landing Page", "Moda", "Motion design"],
+  },
 ]
 
 export function getProjectBySlug(slug: string): Project | undefined {
